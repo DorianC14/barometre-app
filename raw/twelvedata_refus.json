@@ -1,0 +1,10 @@
+{
+ "EWQ": {
+  "until": 1799151730.9119108,
+  "message": "You are not authorized to access OCEA data. Please visit and follow the instructions at https://twelvedata.com/account/add-ons to request access."
+ },
+ "MCHI": {
+  "until": 1799455533.5836399,
+  "message": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data"
+ }
+}
